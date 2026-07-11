@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+config/
+tmp/
+.tmp_pdf_tools/
+vite-scaffold/
+vite-dev*.log
